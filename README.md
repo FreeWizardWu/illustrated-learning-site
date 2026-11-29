@@ -316,7 +316,7 @@ LoRA（大模型）     →  一致性模型  「压缩」
 | 8.4 | 🔀 **[扩散语言模型](https://learn.wizardwu.top/pages/dllm.html)** | 文本也能并行生成 |
 | 8.5 | 🧮 **[神经符号与可验证推理](https://learn.wizardwu.top/pages/neurosymbolic.html)** | 让模型学会证明 |
 | 8.6 | ⏱️ **[自适应计算](https://learn.wizardwu.top/pages/adaptive.html)** | 简单题少算，难题多算 |
-| 8.7 | 🔁 **[循环 Transformer](https://learn.wizardwu.top/pages/looped.html)** | 同一个块，转几圈就是几层 |
+| 8.7 | 🌀 **[循环 Transformer](https://learn.wizardwu.top/pages/looped.html)** | 同一个块，转几圈就是几层 |
 | 8.8 | 🔂 **[持续学习与遗忘](https://learn.wizardwu.top/pages/continual.html)** | 为什么学新的忘旧的 |
 | 8.9 | 🔬 **[机械可解释性](https://learn.wizardwu.top/pages/mechinterp.html)** | 打开黑箱看看里面 |
 | 8.10 | ♻️ **[递归自我改进](https://learn.wizardwu.top/pages/rsi.html)** | 让 AI 改进 AI |
